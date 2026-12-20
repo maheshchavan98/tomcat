@@ -1,7 +1,7 @@
 services:
   nginx:
-    image: python:latest
-    container_name: python-container
+    image: tomcat:latest
+    container_name: tomcat-container
     ports:
       - "8080:8080"
     restart: unless-stopped
